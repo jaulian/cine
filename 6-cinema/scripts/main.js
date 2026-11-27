@@ -16,17 +16,17 @@ async function obtenerDatos(API_KEY, idPeli) {
   let datos = await respuesta.json();
   console.log(datos.Title)
 
-  let btn = document.createElement('button');
-  btn.innerHTML = `<img src="${datos.Poster}">`; 
+  let img = document.createElement('img');
+  img.src = datos.Poster
 
 
   let a = document.createElement('a');
   a.href = "media.html";
-  a.append(btn)
+  a.append(img)
 
   peliculaHTML.append(a)
 
-  btn.addEventListener('click', function name(params) {
+  img.addEventListener('click', function name(params) {
     localStorage.setItem("pelicula", JSON.stringify(datos))
   })
 
