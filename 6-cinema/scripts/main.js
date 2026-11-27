@@ -2,7 +2,7 @@ const peliculaHTML = document.getElementById("peliculaHTML");
 const API_KEY = "22387119";
 
 const idPelis = [
-    "tt0345950", "tt15012798", "tt14614892", "tt8433216"
+    "tt0345950", "tt15012798", "tt14614892", "tt8433216", "tt29485149", "tt43587135"
 ]
 
 for (let index = 0; index < idPelis.length; index++) {
