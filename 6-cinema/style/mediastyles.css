@@ -1,6 +1,7 @@
 html {
     background-size: cover;
     background-repeat: no-repeat;
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
 }
 
 body {
@@ -9,8 +10,24 @@ body {
     color: white;
     height: 100vh;
     flex-wrap: wrap;
+    margin: 1.5rem;
+    padding: 1.1rem;
+    width: fit-content;
+}
+
+h1 {
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+#mediaImg {
+    
 }
 
 #mediaTruncate {
     font-size: 1.25rem;
+}
+
+#mediaTrailer {
+    margin-top: 1.25rem;
 }

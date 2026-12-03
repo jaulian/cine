@@ -1,5 +1,6 @@
 const peliculaHTML = document.getElementById("peliculaHTML");
 const API_KEY = "22387119";
+const body = document.querySelector("body");
 
 const idPelis = [
     "tt0345950", "tt15012798", "tt14614892", "tt8433216", "tt29485149", "tt43587135"
