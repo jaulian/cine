@@ -10,18 +10,13 @@ body {
     color: white;
     height: 100vh;
     flex-wrap: wrap;
-    margin: 1.5rem;
-    padding: 1.1rem;
-    width: fit-content;
+    margin: 1.15rem;
 }
 
 h1 {
     font-weight: bold;
     font-size: 2rem;
-}
-
-#mediaImg {
-    
+    margin-bottom: 1.1rem;
 }
 
 #mediaTruncate {
