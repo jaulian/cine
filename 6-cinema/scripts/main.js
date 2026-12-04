@@ -1,15 +1,19 @@
+import data from '../assets/idPelis.json' assert { type: 'json'}
+console.log(data);
+
 const peliculaHTML = document.getElementById("peliculaHTML");
 const API_KEY = "22387119";
 const body = document.querySelector("body");
 
-const idPelis = [
-    "tt0345950", "tt15012798", "tt14614892", "tt8433216", "tt29485149", "tt43587135"
-]
 
-for (let index = 0; index < idPelis.length; index++) {
-  obtenerDatos(API_KEY, idPelis[index])
-} 
 
+for (const key in idPelis) {
+  if (!Object.hasOwn(idPelis, key)) continue;
+  
+  const element = idPelis[key];
+  
+  obtenerDatos(API_KEY, element)
+}
 
 
 async function obtenerDatos(API_KEY, idPeli) {
