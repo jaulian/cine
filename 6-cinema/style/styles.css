@@ -1,5 +1,14 @@
 html {
     text-align: center;
-    background-image: url(../assets/fabianmarcia.png);
+    background-color: darkcyan;
     
 }
+
+#filtrosHTML {
+    margin: 20px;
+
+    button {
+        margin: 5px;
+    }
+}
+
